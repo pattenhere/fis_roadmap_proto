@@ -1,0 +1,998 @@
+{
+  "phases": [
+    {
+      "id": "current",
+      "displayName": "Current",
+      "startDate": "2025-01-01",
+      "endDate": "2025-12-31",
+      "color": "#0b8d41",
+      "ringPosition": 0,
+      "isArchived": false
+    },
+    {
+      "id": "alpha",
+      "displayName": "Alpha",
+      "startDate": "2026-01-01",
+      "endDate": "2026-06-30",
+      "color": "#1d63d1",
+      "ringPosition": 1,
+      "isArchived": false
+    },
+    {
+      "id": "beta",
+      "displayName": "Beta",
+      "startDate": "2026-07-01",
+      "endDate": "2026-12-31",
+      "color": "#8a4cd8",
+      "ringPosition": 2,
+      "isArchived": false
+    },
+    {
+      "id": "ga",
+      "displayName": "GA",
+      "startDate": "2027-01-01",
+      "endDate": "2027-09-30",
+      "color": "#ee7a26",
+      "ringPosition": 3,
+      "isArchived": false
+    },
+    {
+      "id": "vision",
+      "displayName": "Vision",
+      "startDate": "2027-10-01",
+      "endDate": null,
+      "color": "#0b4a6d",
+      "ringPosition": 4,
+      "isArchived": false
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "name": "Digital Intake Workbench",
+      "domain": "Origination",
+      "description": "Digital Intake Workbench capability for origination operations and targeted institution outcomes.",
+      "phase": "Current",
+      "institutionSegments": [
+        "CommunityBank",
+        "CreditUnion"
+      ],
+      "businessValueScore": 1,
+      "dependencies": [],
+      "availabilityDate": "2026-01-15",
+      "featureOwner": "Product",
+      "tags": [
+        "origination",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Digital Intake Workbench reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-01T05:00:00.000Z",
+      "updatedAt": "2026-03-01T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "name": "AI Credit Spread Summaries",
+      "domain": "Underwriting",
+      "description": "AI Credit Spread Summaries capability for underwriting operations and targeted institution outcomes.",
+      "phase": "Alpha",
+      "institutionSegments": [
+        "RegionalBank",
+        "CommercialLender"
+      ],
+      "businessValueScore": 2,
+      "dependencies": [],
+      "availabilityDate": null,
+      "featureOwner": "Engineering",
+      "tags": [
+        "underwriting",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how AI Credit Spread Summaries reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-02T05:00:00.000Z",
+      "updatedAt": "2026-03-02T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "name": "Covenant Monitoring Grid",
+      "domain": "Closing",
+      "description": "Covenant Monitoring Grid capability for closing operations and targeted institution outcomes.",
+      "phase": "Beta",
+      "institutionSegments": [
+        "CreditUnion",
+        "AgriLender"
+      ],
+      "businessValueScore": 3,
+      "dependencies": [],
+      "availabilityDate": null,
+      "featureOwner": "Sales Engineering",
+      "tags": [
+        "closing",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Covenant Monitoring Grid reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-03T05:00:00.000Z",
+      "updatedAt": "2026-03-03T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "name": "Exception Workflow Router",
+      "domain": "Servicing",
+      "description": "Exception Workflow Router capability for servicing operations and targeted institution outcomes.",
+      "phase": "GA",
+      "institutionSegments": [
+        "CommercialLender",
+        "CommunityBank"
+      ],
+      "businessValueScore": 4,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000002"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "UX",
+      "tags": [
+        "servicing",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Exception Workflow Router reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-04T05:00:00.000Z",
+      "updatedAt": "2026-03-04T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "name": "Portfolio Concentration Lens",
+      "domain": "Compliance",
+      "description": "Portfolio Concentration Lens capability for compliance operations and targeted institution outcomes.",
+      "phase": "Vision",
+      "institutionSegments": [
+        "AgriLender",
+        "RegionalBank"
+      ],
+      "businessValueScore": 5,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000003"
+      ],
+      "availabilityDate": "2026-05-15",
+      "featureOwner": "Product",
+      "tags": [
+        "compliance",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Portfolio Concentration Lens reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-05T05:00:00.000Z",
+      "updatedAt": "2026-03-05T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "name": "ESG Covenant Tracking",
+      "domain": "Analytics",
+      "description": "ESG Covenant Tracking capability for analytics operations and targeted institution outcomes.",
+      "phase": "Current",
+      "institutionSegments": [
+        "CommunityBank",
+        "CreditUnion"
+      ],
+      "businessValueScore": 6,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000004"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Engineering",
+      "tags": [
+        "analytics",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how ESG Covenant Tracking reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-06T05:00:00.000Z",
+      "updatedAt": "2026-03-06T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000007",
+      "name": "Auto-UCC Checklist",
+      "domain": "Integration",
+      "description": "Auto-UCC Checklist capability for integration operations and targeted institution outcomes.",
+      "phase": "Alpha",
+      "institutionSegments": [
+        "RegionalBank",
+        "CommercialLender"
+      ],
+      "businessValueScore": 7,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000005"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Sales Engineering",
+      "tags": [
+        "integration",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Auto-UCC Checklist reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-07T05:00:00.000Z",
+      "updatedAt": "2026-03-07T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000008",
+      "name": "Collateral Revaluation Alerts",
+      "domain": "Origination",
+      "description": "Collateral Revaluation Alerts capability for origination operations and targeted institution outcomes.",
+      "phase": "Beta",
+      "institutionSegments": [
+        "CreditUnion",
+        "AgriLender"
+      ],
+      "businessValueScore": 8,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000006"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "UX",
+      "tags": [
+        "origination",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Collateral Revaluation Alerts reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-01T05:00:00.000Z",
+      "updatedAt": "2026-03-01T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000009",
+      "name": "Borrower Health Signal",
+      "domain": "Underwriting",
+      "description": "Borrower Health Signal capability for underwriting operations and targeted institution outcomes.",
+      "phase": "GA",
+      "institutionSegments": [
+        "CommercialLender",
+        "CommunityBank"
+      ],
+      "businessValueScore": 9,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000007"
+      ],
+      "availabilityDate": "2026-09-15",
+      "featureOwner": "Product",
+      "tags": [
+        "underwriting",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Borrower Health Signal reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-02T05:00:00.000Z",
+      "updatedAt": "2026-03-02T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000010",
+      "name": "Relationship Expansion Radar",
+      "domain": "Closing",
+      "description": "Relationship Expansion Radar capability for closing operations and targeted institution outcomes.",
+      "phase": "Vision",
+      "institutionSegments": [
+        "AgriLender",
+        "RegionalBank"
+      ],
+      "businessValueScore": 10,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000008"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Engineering",
+      "tags": [
+        "closing",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Relationship Expansion Radar reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-03T05:00:00.000Z",
+      "updatedAt": "2026-03-03T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000011",
+      "name": "Document Deficiency Tracker",
+      "domain": "Servicing",
+      "description": "Document Deficiency Tracker capability for servicing operations and targeted institution outcomes.",
+      "phase": "Current",
+      "institutionSegments": [
+        "CommunityBank",
+        "CreditUnion"
+      ],
+      "businessValueScore": 1,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000009"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Sales Engineering",
+      "tags": [
+        "servicing",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Document Deficiency Tracker reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-04T05:00:00.000Z",
+      "updatedAt": "2026-03-04T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000012",
+      "name": "Loan Boarding Studio",
+      "domain": "Compliance",
+      "description": "Loan Boarding Studio capability for compliance operations and targeted institution outcomes.",
+      "phase": "Alpha",
+      "institutionSegments": [
+        "RegionalBank",
+        "CommercialLender"
+      ],
+      "businessValueScore": 2,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000010"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "UX",
+      "tags": [
+        "compliance",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Loan Boarding Studio reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-05T05:00:00.000Z",
+      "updatedAt": "2026-03-05T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000013",
+      "name": "Risk-Based Pricing Coach",
+      "domain": "Analytics",
+      "description": "Risk-Based Pricing Coach capability for analytics operations and targeted institution outcomes.",
+      "phase": "Beta",
+      "institutionSegments": [
+        "CreditUnion",
+        "AgriLender"
+      ],
+      "businessValueScore": 3,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000011"
+      ],
+      "availabilityDate": "2026-01-15",
+      "featureOwner": "Product",
+      "tags": [
+        "analytics",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Risk-Based Pricing Coach reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-06T05:00:00.000Z",
+      "updatedAt": "2026-03-06T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000014",
+      "name": "Syndication Position Tracker",
+      "domain": "Integration",
+      "description": "Syndication Position Tracker capability for integration operations and targeted institution outcomes.",
+      "phase": "GA",
+      "institutionSegments": [
+        "CommercialLender",
+        "CommunityBank"
+      ],
+      "businessValueScore": 4,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000012"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Engineering",
+      "tags": [
+        "integration",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Syndication Position Tracker reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-07T05:00:00.000Z",
+      "updatedAt": "2026-03-07T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000015",
+      "name": "Treasury Cross-Sell Prompt",
+      "domain": "Origination",
+      "description": "Treasury Cross-Sell Prompt capability for origination operations and targeted institution outcomes.",
+      "phase": "Vision",
+      "institutionSegments": [
+        "AgriLender",
+        "RegionalBank"
+      ],
+      "businessValueScore": 5,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000013"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Sales Engineering",
+      "tags": [
+        "origination",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Treasury Cross-Sell Prompt reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-01T05:00:00.000Z",
+      "updatedAt": "2026-03-01T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000016",
+      "name": "Policy Deviation Audit",
+      "domain": "Underwriting",
+      "description": "Policy Deviation Audit capability for underwriting operations and targeted institution outcomes.",
+      "phase": "Current",
+      "institutionSegments": [
+        "CommunityBank",
+        "CreditUnion"
+      ],
+      "businessValueScore": 6,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000014"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "UX",
+      "tags": [
+        "underwriting",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Policy Deviation Audit reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-02T05:00:00.000Z",
+      "updatedAt": "2026-03-02T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000017",
+      "name": "Draw Request Automation",
+      "domain": "Closing",
+      "description": "Draw Request Automation capability for closing operations and targeted institution outcomes.",
+      "phase": "Alpha",
+      "institutionSegments": [
+        "RegionalBank",
+        "CommercialLender"
+      ],
+      "businessValueScore": 7,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000015"
+      ],
+      "availabilityDate": "2026-05-15",
+      "featureOwner": "Product",
+      "tags": [
+        "closing",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Draw Request Automation reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-03T05:00:00.000Z",
+      "updatedAt": "2026-03-03T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000018",
+      "name": "Commercial Renewal Console",
+      "domain": "Servicing",
+      "description": "Commercial Renewal Console capability for servicing operations and targeted institution outcomes.",
+      "phase": "Beta",
+      "institutionSegments": [
+        "CreditUnion",
+        "AgriLender"
+      ],
+      "businessValueScore": 8,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000016"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Engineering",
+      "tags": [
+        "servicing",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Commercial Renewal Console reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-04T05:00:00.000Z",
+      "updatedAt": "2026-03-04T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000019",
+      "name": "Cashflow Stress Explorer",
+      "domain": "Compliance",
+      "description": "Cashflow Stress Explorer capability for compliance operations and targeted institution outcomes.",
+      "phase": "GA",
+      "institutionSegments": [
+        "CommercialLender",
+        "CommunityBank"
+      ],
+      "businessValueScore": 9,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000017"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Sales Engineering",
+      "tags": [
+        "compliance",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Cashflow Stress Explorer reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-05T05:00:00.000Z",
+      "updatedAt": "2026-03-05T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000020",
+      "name": "Credit Memo Copilot",
+      "domain": "Analytics",
+      "description": "Credit Memo Copilot capability for analytics operations and targeted institution outcomes.",
+      "phase": "Vision",
+      "institutionSegments": [
+        "AgriLender",
+        "RegionalBank"
+      ],
+      "businessValueScore": 10,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000018"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "UX",
+      "tags": [
+        "analytics",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Credit Memo Copilot reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-06T05:00:00.000Z",
+      "updatedAt": "2026-03-06T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000021",
+      "name": "Covenant Breach Simulator",
+      "domain": "Integration",
+      "description": "Covenant Breach Simulator capability for integration operations and targeted institution outcomes.",
+      "phase": "Current",
+      "institutionSegments": [
+        "CommunityBank",
+        "CreditUnion"
+      ],
+      "businessValueScore": 1,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000019"
+      ],
+      "availabilityDate": "2026-09-15",
+      "featureOwner": "Product",
+      "tags": [
+        "integration",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Covenant Breach Simulator reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-07T05:00:00.000Z",
+      "updatedAt": "2026-03-07T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000022",
+      "name": "Agri Seasonal Exposure View",
+      "domain": "Origination",
+      "description": "Agri Seasonal Exposure View capability for origination operations and targeted institution outcomes.",
+      "phase": "Alpha",
+      "institutionSegments": [
+        "RegionalBank",
+        "CommercialLender"
+      ],
+      "businessValueScore": 2,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000020"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Engineering",
+      "tags": [
+        "origination",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Agri Seasonal Exposure View reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-01T05:00:00.000Z",
+      "updatedAt": "2026-03-01T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000023",
+      "name": "Construction Inspection Feed",
+      "domain": "Underwriting",
+      "description": "Construction Inspection Feed capability for underwriting operations and targeted institution outcomes.",
+      "phase": "Beta",
+      "institutionSegments": [
+        "CreditUnion",
+        "AgriLender"
+      ],
+      "businessValueScore": 3,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000021"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Sales Engineering",
+      "tags": [
+        "underwriting",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Construction Inspection Feed reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-02T05:00:00.000Z",
+      "updatedAt": "2026-03-02T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000024",
+      "name": "Problem Loan Early Warning",
+      "domain": "Closing",
+      "description": "Problem Loan Early Warning capability for closing operations and targeted institution outcomes.",
+      "phase": "GA",
+      "institutionSegments": [
+        "CommercialLender",
+        "CommunityBank"
+      ],
+      "businessValueScore": 4,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000022"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "UX",
+      "tags": [
+        "closing",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Problem Loan Early Warning reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-03T05:00:00.000Z",
+      "updatedAt": "2026-03-03T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000025",
+      "name": "Delinquency Recovery Planner",
+      "domain": "Servicing",
+      "description": "Delinquency Recovery Planner capability for servicing operations and targeted institution outcomes.",
+      "phase": "Vision",
+      "institutionSegments": [
+        "AgriLender",
+        "RegionalBank"
+      ],
+      "businessValueScore": 5,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000023"
+      ],
+      "availabilityDate": "2026-01-15",
+      "featureOwner": "Product",
+      "tags": [
+        "servicing",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Delinquency Recovery Planner reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-04T05:00:00.000Z",
+      "updatedAt": "2026-03-04T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000026",
+      "name": "Smart Workflow Templates",
+      "domain": "Compliance",
+      "description": "Smart Workflow Templates capability for compliance operations and targeted institution outcomes.",
+      "phase": "Current",
+      "institutionSegments": [
+        "CommunityBank",
+        "CreditUnion"
+      ],
+      "businessValueScore": 6,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000024"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Engineering",
+      "tags": [
+        "compliance",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Smart Workflow Templates reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-05T05:00:00.000Z",
+      "updatedAt": "2026-03-05T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000027",
+      "name": "Institution API Marketplace",
+      "domain": "Analytics",
+      "description": "Institution API Marketplace capability for analytics operations and targeted institution outcomes.",
+      "phase": "Alpha",
+      "institutionSegments": [
+        "RegionalBank",
+        "CommercialLender"
+      ],
+      "businessValueScore": 7,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000025"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Sales Engineering",
+      "tags": [
+        "analytics",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Institution API Marketplace reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-06T05:00:00.000Z",
+      "updatedAt": "2026-03-06T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000028",
+      "name": "Data Quality Rule Studio",
+      "domain": "Integration",
+      "description": "Data Quality Rule Studio capability for integration operations and targeted institution outcomes.",
+      "phase": "Beta",
+      "institutionSegments": [
+        "CreditUnion",
+        "AgriLender"
+      ],
+      "businessValueScore": 8,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000026"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "UX",
+      "tags": [
+        "integration",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Data Quality Rule Studio reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-07T05:00:00.000Z",
+      "updatedAt": "2026-03-07T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000029",
+      "name": "Regulatory Change Radar",
+      "domain": "Origination",
+      "description": "Regulatory Change Radar capability for origination operations and targeted institution outcomes.",
+      "phase": "GA",
+      "institutionSegments": [
+        "CommercialLender",
+        "CommunityBank"
+      ],
+      "businessValueScore": 9,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000027"
+      ],
+      "availabilityDate": "2026-05-15",
+      "featureOwner": "Product",
+      "tags": [
+        "origination",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Regulatory Change Radar reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-01T05:00:00.000Z",
+      "updatedAt": "2026-03-01T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000030",
+      "name": "Customer 360 Loan Timeline",
+      "domain": "Underwriting",
+      "description": "Customer 360 Loan Timeline capability for underwriting operations and targeted institution outcomes.",
+      "phase": "Vision",
+      "institutionSegments": [
+        "AgriLender",
+        "RegionalBank"
+      ],
+      "businessValueScore": 10,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000028"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Engineering",
+      "tags": [
+        "underwriting",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Customer 360 Loan Timeline reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-02T05:00:00.000Z",
+      "updatedAt": "2026-03-02T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000031",
+      "name": "Dynamic Limit Rebalancer",
+      "domain": "Closing",
+      "description": "Dynamic Limit Rebalancer capability for closing operations and targeted institution outcomes.",
+      "phase": "Current",
+      "institutionSegments": [
+        "CommunityBank",
+        "CreditUnion"
+      ],
+      "businessValueScore": 1,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000029"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Sales Engineering",
+      "tags": [
+        "closing",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Dynamic Limit Rebalancer reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-03T05:00:00.000Z",
+      "updatedAt": "2026-03-03T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000032",
+      "name": "Risk Appetite Mapping",
+      "domain": "Servicing",
+      "description": "Risk Appetite Mapping capability for servicing operations and targeted institution outcomes.",
+      "phase": "Alpha",
+      "institutionSegments": [
+        "RegionalBank",
+        "CommercialLender"
+      ],
+      "businessValueScore": 2,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000030"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "UX",
+      "tags": [
+        "servicing",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Risk Appetite Mapping reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-04T05:00:00.000Z",
+      "updatedAt": "2026-03-04T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000033",
+      "name": "Pricing Elasticity Explorer",
+      "domain": "Compliance",
+      "description": "Pricing Elasticity Explorer capability for compliance operations and targeted institution outcomes.",
+      "phase": "Beta",
+      "institutionSegments": [
+        "CreditUnion",
+        "AgriLender"
+      ],
+      "businessValueScore": 3,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000031"
+      ],
+      "availabilityDate": "2026-09-15",
+      "featureOwner": "Product",
+      "tags": [
+        "compliance",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Pricing Elasticity Explorer reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-05T05:00:00.000Z",
+      "updatedAt": "2026-03-05T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000034",
+      "name": "Market Benchmark Overlay",
+      "domain": "Analytics",
+      "description": "Market Benchmark Overlay capability for analytics operations and targeted institution outcomes.",
+      "phase": "GA",
+      "institutionSegments": [
+        "CommercialLender",
+        "CommunityBank"
+      ],
+      "businessValueScore": 4,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000032"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Engineering",
+      "tags": [
+        "analytics",
+        "roadmap",
+        "insights"
+      ],
+      "demoNarrative": "Show how Market Benchmark Overlay reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-06T05:00:00.000Z",
+      "updatedAt": "2026-03-06T05:00:00.000Z"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000035",
+      "name": "Institution Readiness Predictor",
+      "domain": "Integration",
+      "description": "Institution Readiness Predictor capability for integration operations and targeted institution outcomes.",
+      "phase": "Vision",
+      "institutionSegments": [
+        "AgriLender",
+        "RegionalBank"
+      ],
+      "businessValueScore": 5,
+      "dependencies": [
+        "00000000-0000-4000-8000-000000000033"
+      ],
+      "availabilityDate": null,
+      "featureOwner": "Sales Engineering",
+      "tags": [
+        "integration",
+        "roadmap",
+        "automation"
+      ],
+      "demoNarrative": "Show how Institution Readiness Predictor reduces cycle time and improves portfolio confidence.",
+      "isDraft": false,
+      "createdAt": "2026-03-07T05:00:00.000Z",
+      "updatedAt": "2026-03-07T05:00:00.000Z"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "00000000-0000-4000-8000-000000009001",
+      "name": "Regional Bank - Origination Modernization",
+      "narrativeArc": "Pain-to-Solution",
+      "institutionProfile": {
+        "profileText": "Regional bank modernizing commercial origination and underwriting throughput",
+        "assetSizeTier": "Regional",
+        "charterType": "Bank",
+        "primaryLendingVerticals": [
+          "Commercial Real Estate",
+          "C&I"
+        ],
+        "technologyMaturity": "Moderate",
+        "painPoints": [
+          "manual underwriting",
+          "slow approvals"
+        ]
+      },
+      "selectedCapabilityIds": [
+        "00000000-0000-4000-8000-000000000001",
+        "00000000-0000-4000-8000-000000000002",
+        "00000000-0000-4000-8000-000000000020"
+      ],
+      "steps": [
+        {
+          "capabilityId": "00000000-0000-4000-8000-000000000001",
+          "talkingPoint": "Start with intake to reduce handoffs and improve submission quality."
+        },
+        {
+          "capabilityId": "00000000-0000-4000-8000-000000000002",
+          "talkingPoint": "Apply AI summaries to accelerate credit package preparation."
+        },
+        {
+          "capabilityId": "00000000-0000-4000-8000-000000000020",
+          "talkingPoint": "Use memo copilot to standardize decision communication."
+        }
+      ],
+      "presenterNotes": "Focus on speed to decision and credit quality consistency.",
+      "createdAt": "2026-03-01T05:00:00.000Z",
+      "updatedAt": "2026-03-01T05:00:00.000Z"
+    }
+  ]
+}
